@@ -1,0 +1,45 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+img{
+position:absolute;
+top:20%;
+left:30%;
+width:350px;
+height:450px;
+border-radius:20px;
+}
+.container{
+position:absolute;
+top:22%;
+left:31%;
+display:flex;
+}
+.cal{
+padding:20px;
+border-radius:20px;
+}
+.cal form input{
+border:1px solid black;
+outline:0;
+width:70px;
+height:30px;
+font-size:20px;
+margin:10px;
+border-radius:10px;
+box-shadow:-5px -5px 10px black,5px 5px 10px black;
+}
+#dis input{
+width:260px;
+height:20px;
+padding:20px;
+}
+.val{
+position:absolute;
+left:21%;
+}
+input:hover{
+transform:scale(1.1);
+}

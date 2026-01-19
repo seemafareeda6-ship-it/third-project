@@ -1,0 +1,52 @@
+<html>
+<head> 
+<title></title>
+<link href="project.css" rel="stylesheet">
+</head>
+
+<body bgcolor="pink">
+<div>
+<img src="C:\Users\marri\OneDrive\Desktop\pics\pics\white.jpg">
+<div class="container">
+<div class="cal">
+<form>
+<div class="display">
+<div id="dis">
+<input type="text" name="display">
+</div>
+</div>
+<div>
+<input type="button" value="C" onclick="display.value =''">
+<input type="button" value="/" onclick="display.value +='/'">
+<input type="button" value="*" onclick="display.value +='*'">
+</div>
+<div>
+<input type="button" value="7" onclick="display.value +='7'">
+<input type="button" value="8" onclick="display.value +='8'">
+<input type="button" value="9" onclick="display.value +='9'">
+</div>
+<div>
+<input  style="background-color:orange" type="button" value="-" onclick="display.value +='-'">
+<input type="button" value="4" onclick="display.value +='4'">
+<input type="button" value="5" onclick="display.value +='5'">
+</div>
+<div>
+<input type="button" value="6" onclick="display.value +='6'">
+<input  style="background-color:orange" type="button" value="+" onclick="display.value +='+'">
+<input type="button" value="1" onclick="display.value +='1'">
+</div>
+<div>
+<input type="button" value="2" onclick="display.value +='2'">
+<input type="button" value="3" onclick="display.value +='3'">
+<input  style="background-color:skyblue" type="button" value="=" onclick="display.value =eval(display.value)">
+</div>
+<div class="val">
+<input type="button" value="0" onclick="display.value +='0'">
+<input type="button" value="." onclick="display.value +='.'">
+</div>
+</form>
+</div>
+</div>
+</div>
+</body>
+</html>

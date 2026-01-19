@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flipkart Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Flipkart Clone</div>
+    <input type="text" placeholder="Search for products, brands and more">
+    <div class="cart" onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</div>
+    <a href="login.html" class="login-btn">Login</a>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#">Mobiles</a>
+    <a href="#">Electronics</a>
+    <a href="#">Home</a>
+    <a href="#">Fashion</a>
+    <a href="#">Appliances</a>
+    <a href="#">Grocery</a>
+  </nav>
+
+  <!-- Banner -->
+  <div class="banner"></div>
+
+  <!-- Product Sections -->
+  <section class="section">
+    <h2>Top Deals on Mobiles</h2>
+    <div class="products" id="mobileProducts"></div>
+  </section>
+
+  <section class="section">
+    <h2>Best of Electronics</h2>
+    <div class="products" id="electronicProducts"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Flipkart Clone Demo. Made with HTML, CSS, JS.
+  </footer>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <h3>Your Cart</h3>
+      <ul id="cartItems"></ul>
+      <p><strong>Total: ₹<span id="totalPrice">0</span></strong></p>
+      <button onclick="checkout()">Checkout</button>
+      <button onclick="closeCart()">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
